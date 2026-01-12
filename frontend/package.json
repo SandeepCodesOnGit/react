@@ -25,5 +25,11 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "vite": "^7.2.4"
-  }
+  },
+  "scripts": {
+  "dev": "vite",          <-- This is for your local machine ONLY
+  "build": "vite build",  <-- This is what Vercel needs to run
+  "lint": "eslint .",
+  "preview": "vite preview"
+}
 }
